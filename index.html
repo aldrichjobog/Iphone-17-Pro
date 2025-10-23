@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>iPhone 17 Pro Max | Apple</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      /* ---------- Base ---------- */
+      :root{
+        --accent: #0071e3;
+        --muted: #6b6b6b;
+        --bg: #f5f5f7;
+      }
+      html,body{height:100%}
+      body{
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        color:#111;
+        margin:0;
+        background:linear-gradient(180deg,#fff 0%, var(--bg) 100%);
+        -webkit-font-smoothing:antialiased;
+        scroll-behavior:smooth;
+      }
+      a{color:var(--accent);text-decoration:none}
+
+      /* ---------- Navigation ---------- */
+      .navbar{
+        backdrop-filter: blur(8px);
+        background-color: rgba(255,255,255,0.6) !important;
+        transition: background-color .25s ease, box-shadow .25s ease, transform .25s ease;
+      }
+      .navbar.scrolled{
+        background-color: rgba(255,255,255,0.95) !important;
+        box-shadow: 0 6px 24px rgba(16,24,40,0.08);
+      }
+      .navbar-brand{font-weight:600;letter-spacing:.2px}
+      .navbar-brand img{width:22px;margin-right:.5rem}
+      .nav-link{color:#111 !important;padding:.6rem 0;margin:0 .35rem;font-weight:500}
+      .nav-link.active{color:var(--accent) !important;border-bottom:2px solid var(--accent);padding-bottom:.4rem}
+
+      /* ---------- Hero ---------- */
+      .hero{
+        min-height:78vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        position:relative;
+        overflow:hidden;
+        background:linear-gradient(180deg,#000 0%, #0b0b0b 100%);
+        color:#fff;
+        padding:6rem 1rem;
+      }
+      .hero-inner{max-width:1200px;width:100%;display:grid;grid-template-columns:1fr 540px;gap:2.5rem;align-items:center}
+      .hero-copy h1{font-size:3.05rem;margin-bottom:.5rem;line-height:1.03}
+      .hero-copy p.lead{color:rgba(255,255,255,0.85);font-size:1.15rem}
+      .hero-phone{display:flex;align-items:center;justify-content:center}
+      .phone-img{max-width:420px;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:translateY(0);transition:transform .6s cubic-bezier(.2,.9,.2,1)}
+      .hero-phone .phone-frame{position:relative}
+      .phone-badge{position:absolute;left:12px;top:12px;background:rgba(255,255,255,0.08);backdrop-filter:blur(4px);padding:.35rem .6rem;border-radius:999px;font-weight:600}
+
+      /* subtle parallax layers */
+      .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 10% 10%, rgba(0,113,227,0.06), transparent 20%), radial-gradient(500px 300px at 90% 80%, rgba(0,113,227,0.03), transparent 25%);pointer-events:none}
+
+      /* ---------- Sections ---------- */
+      section{padding:5.5rem 1rem}
+      .section-plain{background:#fff}
+      .section-muted{background:var(--bg)}
+      .section-dark{background:#0b0b0b;color:#fff}
+      .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
+      .feature-card{background:#fff;border-radius:14px;padding:1.6rem;box-shadow:0 10px 30px rgba(16,24,40,0.06)}
+      .feature-card h4{margin-bottom:.5rem}
+      .feature-card p{color:var(--muted)}
+
+      /* gallery */
+      .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+      .gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px;box-shadow:0 10px 30px rgba(16,24,40,.08);transition:transform .35s ease}
+      .gallery img:hover{transform:scale(1.03)}
+
+      /* utilities */
+      .muted{color:var(--muted)}
+      .small{font-size:.9rem}
+
+      /* reveal animations */
+      .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s cubic-bezier(.2,.9,.2,1)}
+      .reveal.visible{opacity:1;transform:none}
+
+      /* footer */
+      footer{padding:3rem 1rem;background:linear-gradient(180deg,#0b0b0b 0%, #050505 100%);color:#9aa0a6}
+
+      /* responsive */
+      @media(max-width:991px){
+        .hero-inner{grid-template-columns:1fr}
+        .gallery{grid-template-columns:repeat(2,1fr)}
+      }
+      @media(max-width:575px){
+        .hero{padding:4rem 1rem}
+        .phone-img{max-width:300px}
+        .gallery img{height:150px}
+        .feature-grid{grid-template-columns:1fr}
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple"> iPhone 17 Pro Max
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav align-items-center">
+            <li class="nav-item"><a class="nav-link" href="#display">Display</a></li>
+            <li class="nav-item"><a class="nav-link" href="#camera">Camera</a></li>
+            <li class="nav-item"><a class="nav-link" href="#frontcam">Front Cam</a></li>
+            <li class="nav-item"><a class="nav-link" href="#chip">Chip</a></li>
+            <li class="nav-item"><a class="nav-link" href="#battery">Battery</a></li>
+            <li class="nav-item ms-3"><a class="nav-link small muted" href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="reveal" style="transition-delay:120ms">
+            <h1>iPhone 17 Pro Max</h1>
+            <p class="lead">A new era of power, precision and experience — reimagined for creative minds and pros.</p>
+            <p class="muted small">6.3‑inch display • A19 Pro • Advanced camera system • Up to 31 hours battery life</p>
+          </div>
+        </div>
+
+        <div class="hero-phone">
+          <div class="phone-frame reveal" style="transition-delay:240ms">
+            <span class="phone-badge">Pro Max</span>
+            <img src="images/Iphone1.png" alt="iPhone 17 Pro Max" class="phone-img">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- DISPLAY -->
+    <section id="display" class="section section-muted">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 reveal">
+            <img src="images/Iphone2.png" alt="Display" class="img-fluid" style="border-radius:14px;box-shadow:0 20px 60px rgba(16,24,40,.08)">
+          </div>
+          <div class="col-lg-6 reveal" style="transition-delay:120ms">
+            <h2>Brilliant. Smooth. Resilient.</h2>
+            <p class="muted">6.3‑inch display with ProMotion up to 120Hz¹. Ceramic Shield 2 front with 3× better scratch resistance. Forged aluminum unibody design for premium feel and durability.</p>
+
+            <div class="mt-4 feature-grid">
+              <div class="feature-card">
+                <h4>ProMotion 120Hz</h4>
+                <p>Smoother scrolling, faster responsiveness and adaptive refresh that saves battery.</p>
+              </div>
+              <div class="feature-card">
+                <h4>Ceramic Shield 2</h4>
+                <p>Next-gen front glass engineered for toughness and clarity — tougher against everyday wear.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAMERA -->
+    <section id="camera" class="section section-dark">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 order-lg-2 mb-4 reveal">
+            <img src="images/Iphone3.png" alt="Camera" class="img-fluid" style="border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)">
+          </div>
+          <div class="col-lg-6 order-lg-1 reveal" style="transition-delay:120ms">
+            <h2>The ultimate Pro camera system</h2>
+            <p class="muted">All‑new 48MP rear cameras and 8× optical‑quality zoom — the widest zoom range ever in an iPhone. Capture cinematic video, refined low‑light photos, and high‑resolution detail with computational photography.</p>
+
+            <div class="mt-4 feature-grid">
+              <div class="feature-card">
+                <h4>48MP Wide Camera</h4>
+                <p>Pixel‑level detail and improved low‑light performance for pro workflows.</p>
+              </div>
+              <div class="feature-card">
+                <h4>8× Optical‑Quality Zoom</h4>
+                <p>Periscope-style optics deliver true optical‑quality reach for portraits and distant subjects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRONT CAMERA -->
+    <section id="frontcam" class="section section-plain">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 reveal">
+            <img src="images/Iphone4.png" alt="Front Camera" class="img-fluid" style="border-radius:14px;box-shadow:0 20px 60px rgba(16,24,40,.08)">
+          </div>
+          <div class="col-lg-6 reveal" style="transition-delay:120ms">
+            <h2>18MP Center Stage front camera</h2>
+            <p class="muted">Flexible framing for group selfies, smarter tracking with Center Stage, and Dual Capture for simultaneous front and rear recording — perfect for creators and everyone who loves to share.</p>
+
+            <div class="mt-4 feature-grid">
+              <div class="feature-card">
+                <h4>Dual Capture</h4>
+                <p>Film with front and rear cameras at once to get both perspectives in one video.</p>
+              </div>
+              <div class="feature-card">
+                <h4>Smarter Group Selfies</h4>
+                <p>Auto‑frame and keep everyone in focus as the group moves.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHIP -->
+    <section id="chip" class="section section-dark">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 reveal">
+            <img src="images/Iphone5.png" alt="A19 Pro" class="img-fluid" style="border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)">
+          </div>
+          <div class="col-lg-6 reveal" style="transition-delay:120ms">
+            <h2>A19 Pro chip with 6‑core GPU</h2>
+            <p class="muted">Vapor cooled and optimized for peak sustained performance. A19 Pro delivers high‑performance CPU and GPU throughput for games, pro apps, and on‑device machine learning while keeping energy consumption efficient.</p>
+
+            <div class="mt-4 feature-grid">
+              <div class="feature-card">
+                <h4>Vapor‑chamber cooling</h4>
+                <p>Advanced thermal design keeps the chip cool under heavy workloads.</p>
+              </div>
+              <div class="feature-card">
+                <h4>On‑device intelligence</h4>
+                <p>Accelerated machine learning for smarter photography, faster Siri, and powerful photo/video features.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BATTERY / iOS -->
+    <section id="battery" class="section section-plain">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 reveal">
+            <img src="images/Iphone6.png" alt="Battery & iOS" class="img-fluid" style="border-radius:14px;box-shadow:0 20px 60px rgba(16,24,40,.08)">
+          </div>
+          <div class="col-lg-6 reveal" style="transition-delay:120ms">
+            <h2>Breakthrough battery life & iOS innovation</h2>
+            <p class="muted">Up to 31 hours of video playback². iOS brings a fresh visual language and deep integration with Apple Intelligence³ — making everyday tasks faster, more personal, and more secure.</p>
+
+            <div class="mt-4 feature-grid">
+              <div class="feature-card">
+                <h4>All‑day battery</h4>
+                <p>Longer playback and smarter power management so you go further between charges.</p>
+              </div>
+              <div class="feature-card">
+                <h4>Privacy & security</h4>
+                <p>On‑device processing and industry‑leading privacy protections keep your data safe.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section section-muted">
+      <div class="container">
+        <h3 class="mb-4 reveal">Product gallery</h3>
+        <p class="muted small mb-4 reveal">Swipe or click to view different colorways and angles. (Images are renderings.)</p>
+        <div class="gallery reveal" style="transition-delay:80ms">
+          <img src="images/Iphone1.png" alt="Phone 1">
+          <img src="images/Iphone2.png" alt="Phone 2">
+          <img src="images/Iphone3.png" alt="Phone 3">
+          <img src="images/Iphone4.png" alt="Phone 4">
+          <img src="images/Iphone5.png" alt="Phone 5">
+          <img src="images/Iphone6.png" alt="Phone 6">
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container text-center">
+        <p class="mb-1">© 2025 Apple Inc. All rights reserved.</p>
+        <p class="small muted">iPhone 17 Pro Max — Designed in California. Footnotes: ¹Display specifications may vary. ²Battery life depends on device settings and usage. ³Apple Intelligence features require iOS updates.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Reveal on scroll using IntersectionObserver
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },{threshold: 0.12});
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      // Navbar scroll effect and active link highlighting
+      const nav = document.querySelector('.navbar');
+      const links = document.querySelectorAll('.nav-link');
+      const sections = Array.from(links).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+      function onScroll(){
+        if(window.scrollY > 40) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+
+        // find active section
+        let index = sections.findIndex(sec => {
+          const rect = sec.getBoundingClientRect();
+          return rect.top <= window.innerHeight*0.35 && rect.bottom >= window.innerHeight*0.25;
+        });
+        links.forEach(l => l.classList.remove('active'));
+        if(index >= 0) links[index].classList.add('active');
+      }
+      window.addEventListener('scroll', onScroll, {passive:true});
+      window.addEventListener('load', onScroll);
+
+      // Basic parallax for hero phone
+      const phone = document.querySelector('.phone-img');
+      window.addEventListener('scroll', () => {
+        const sc = window.scrollY;
+        if(phone) phone.style.transform = `translateY(${Math.min(sc * 0.08, 30)}px)`;
+      }, {passive:true});
+    </script>
+  </body>
+</html>
